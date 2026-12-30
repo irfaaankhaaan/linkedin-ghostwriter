@@ -30,7 +30,7 @@ If the person gives you a voice guide, read it first. Where it differs from this
 
 ## How to write a post
 
-A post doesn't have to fit a fixed template. `references/post-types.md` has optional templates for a carousel, a remix, a talking video and a story with photos.
+A post doesn't have to fit a fixed template. `references/post-types.md` has optional templates for a trend post, an insight, a carousel, a remix, a talking video and a story with photos.
 
 ### 1. Find the one specific thing
 
@@ -39,6 +39,7 @@ Every post needs something only the writer has: a number that changed, a thing t
 - Use only facts, numbers, names and quotes they gave you. Flag anything you had to assume.
 - If the input is too thin for the angle you want, ask one short question or pick an angle the input can carry.
 - For a **remix** of someone else's post, take the structure and the idea, never the sentences. Every specific must be the writer's own. `references/teardowns.md` shows how top posts are built beat by beat.
+- For a **trend post** (news, or something people are discussing), the writer gives the take. Never choose the angle for them: ask for it. Check the facts first, and say in words who did or said it.
 
 ### 2. Pick the angle
 
@@ -160,7 +161,7 @@ From the same data (posting day in UTC; the creators live in different time zone
 - `references/craft-rules.md`: body, rhythm, phrases that win and lose, closes, what drives comments and reposts, and the pre-delivery checklist.
 - `references/teardowns.md`: 9 top posts broken down beat by beat, so a remix copies the structure and nothing else.
 - `references/creator-playbooks.md`: what each of the top creators does differently, with numbers. Use it to borrow one creator's formula on purpose.
-- `references/post-types.md`: optional templates for a carousel, a remix, a talking video and a story with photos.
+- `references/post-types.md`: optional templates for a trend post, an insight, a carousel, a remix, a talking video and a story with photos.
 - `references/what-the-data-says.md`: method and every table behind the numbers in this skill.
 - `references/top-posts-index.csv`: all 1,036 top posts ranked, with creator, format, angle, hook type, line-2 type, closing type, metrics, first line and link. Rows with `life_event = yes` (graduations, new jobs, hiring, birthdays) score on congratulations; don't copy them.
 - `scripts/check_draft.py`: the draft checker.

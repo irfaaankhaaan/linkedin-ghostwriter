@@ -1,10 +1,53 @@
 # Post types (optional)
 
-Templates for four common post types: a teaching carousel, a remix, a talking video and a story with photos. Use one when the post clearly is one of these. Any other post follows the main workflow in SKILL.md.
+Templates for six common post types: a trend post, an insight, a teaching carousel, a remix, a talking video and a story with photos. Use one when the post clearly is one of these. Any other post follows the main workflow in SKILL.md.
 
 **Numbers** are creator percentiles (where a post ranked among that creator's own posts; 0.50 = typical).
 
 **A note on scheduling:** Monday to Wednesday did best in the data (0.52 each) and Thursday did worse (0.48). Multi-photo story posts are the strongest format (0.64 to 0.65), so give them an early-week slot.
+
+---
+
+## Trend (your take on something people are talking about)
+
+**What the data says:** news lands at 0.52 to 0.53 when it is made about the reader. An opinion on its own lands at 0.50. A news post earns its place through the writer's take and something they have done or seen, never through the headline.
+
+**The writer gives the take. You never pick it.** If they hand over a topic with no take, ask one question ("What do you think about this, and why?") and wait. A trend post with no take in it is a news summary, and that counts as a failure.
+
+**Before writing:**
+1. Check the facts and the date in a source you can open. If you can't check, use only what the writer gave you.
+2. Say in words who did or said it. Never copy the wording of the article or the LinkedIn post, and no links in the post.
+3. If the writer's take rests on something that turned out to be wrong, tell them before you write.
+
+**Template (1,000 to 1,500 characters):**
+1. Hook: the writer's point, or what they did when they saw the news. Skip the headline.
+2. Line 2: a parenthetical or a 5-word line.
+3. One to three lines on what happened, for people who missed it.
+4. The take, in the writer's own words, with the reason behind it.
+5. Something they have built, tested or seen that backs it.
+6. What it means for the reader, as far as the writer's take goes.
+7. Close: a statement or a P.S.
+
+**In the delivery notes:** name the source of each fact you used.
+
+---
+
+## Insight (one lesson from the work)
+
+**What the data says:** opinions with nothing behind them do no better than average (0.50). The same point carried by the writer's own result (0.59) or something they built (0.58) does better.
+
+**One idea per post.** If the input holds two, write about the stronger one and save the other for later.
+
+**Template (1,000 to 1,500 characters):**
+1. Hook: the point, said as something the writer noticed, did or changed.
+2. Line 2: a parenthetical or a very short line.
+3. What people usually do or believe, in one or two lines.
+4. What the writer saw instead: the moment, the number or the example that taught them.
+5. Why it is true, in plain words.
+6. What the reader can take from it.
+7. Close: the point again in fresh words, as short as you can make it.
+
+If the input has the point but no example, ask for one. If there isn't one, keep the post short and honest.
 
 ---
 

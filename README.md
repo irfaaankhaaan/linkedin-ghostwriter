@@ -13,7 +13,7 @@ linkedin-ghostwriter/
 │   ├── craft-rules.md                body, rhythm, phrases that win and lose, closes, checklist
 │   ├── teardowns.md                  9 top posts broken down beat by beat
 │   ├── creator-playbooks.md          what each top creator does differently
-│   ├── post-types.md                 carousel, remix, talking video and story templates
+│   ├── post-types.md                 trend, insight, carousel, remix, talking video and story templates
 │   ├── what-the-data-says.md         method and the full tables
 │   └── top-posts-index.csv           the 1,036 top posts, ranked and tagged, with links
 └── scripts/
@@ -54,9 +54,15 @@ Ask Claude for a post the way you'd brief a ghostwriter, with the real detail:
 
 > Remix the structure of post #41 from the index for my story about firing a client.
 
+> Trend post: OpenAI just launched [the news]. My take: it won't save anyone time until their files are in order. Check the facts first.
+
 > Score this draft and tell me what to fix.
 
-The skill asks for missing specifics instead of inventing them, writes three hook options, and checks the draft.
+The skill asks for missing specifics instead of inventing them, writes three hook options, and checks the draft. For a trend post it asks for your take if you didn't give one: the angle is always yours.
+
+## Use it inside a content system
+
+This is the kind of writing guide I run my own LinkedIn content system on: ideas in a Google Sheet, drafts by Claude, approval in Slack. There is a free version with a step by step setup guide at [zajilabs.com/free-ai-systems/content-system](https://zajilabs.com/free-ai-systems/content-system/). To give it this skill, open the Ghostwriter Skill tab in your sheet, replace the text next to SKILL.md with the text of `SKILL.md` from here, and add one row for each reference file you want it to read (file name in the first column, the text in the second). `post-types.md`, `hook-library.md` and `craft-rules.md` are a good start. Leave out `top-posts-index.csv`: it is too big for a sheet cell.
 
 ## The checker
 
